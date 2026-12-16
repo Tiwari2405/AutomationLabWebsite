@@ -1,0 +1,71 @@
+[
+    {
+      "testName": "with mandatory fields",
+      "firstName": "Ankit",
+      "lastName": "Tiwari",
+      "email": "ankit1001@gmail.com",
+      "telephone": "9876543210",
+      "gender": "Male",
+      "dateOfBirth": "05/24/1997",
+      "country": "Canada",
+      "password": "Test@12345",
+      "confirmPassword": "Test@12345",
+      "expectedResult": "success"
+    },
+    {
+      "testName": "with all fields",
+      "firstName": "Rahul",
+      "lastName": "Sharma",
+      "email": "rahul1234@gmail.com",
+      "telephone": "9876543211",
+      "gender": "Female",
+      "dateOfBirth": "05/24/1997",
+      "country": "India",
+      "interests": ["Sports"],
+      "password": "Test@12345",
+      "confirmPassword": "Test@12345",
+      "expectedResult": "success"
+    },
+    {
+      "testName": "with missing first name",
+      "firstName": "",
+      "lastName": "Verma",
+      "email": "verma101@gmail.com",
+      "telephone": "9876543212",
+      "gender": "Female",
+      "dateOfBirth": "05/24/1997",
+      "country": "India",
+      "interests": ["Books"],
+      "password": "Test@12345",
+      "confirmPassword": "Test@12345",
+      "expectedResult": "error"
+    },
+    {
+      "testName": "with password mismatch",
+      "firstName": "Amit",
+      "lastName": "Kumar",
+      "email": "amit101@gmail.com",
+      "telephone": "9876543213",
+      "gender": "Male",
+      "dateOfBirth": "05/24/1997",
+      "country": "India",
+      "interests": ["Electronics"],
+      "password": "Test@12345",
+      "confirmPassword": "Test@123",
+      "expectedResult": "error"
+    },
+    {
+      "testName": "with wrong email",
+      "firstName": "Priya",
+      "lastName": "Verma",
+      "email": "priyagmail.com",
+      "telephone": "9876543213",
+      "gender": "Other",
+      "dateOfBirth": "05/24/1997",
+      "country": "India",
+      "interests": ["Fashion", "Books"],
+      "password": "Test@12345",
+      "confirmPassword": "Test@12345",
+      "expectedResult": "error"
+    }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "testName": "Login For Valid Credential!",
+    "email": "demo@demo.com",
+    "password": "demo",
+    "status": "valid"
+  },
+  {
+    "testName": "Login For invalid User with valid pass!",
+    "email": "invalid_user",
+    "password": "demo",
+    "status": "invalid"
+  },
+  {
+    "testName": "Login For Valid email with invalid pass!",
+    "email": "demo@demo.com",
+    "password": "wrong_password",
+    "status": "invalid"
+  },
+  {
+    "testName": "Login For empty email!",
+    "email": "",
+    "password": "demo",
+    "status": "invalid"
+  },
+  {
+    "testName": "Login For empty pass!",
+    "email": "demo@demo.com",
+    "password": "",
+    "status": "invalid"
+  },
+  {
+    "testName": "Login For empty email and pass!",
+    "email": "",
+    "password": "",
+    "status": "invalid"
+  }
+]

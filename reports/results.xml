@@ -1,0 +1,118 @@
+<testsuites id="" name="" tests="34" failures="1" skipped="0" errors="0" time="80.632613">
+<testsuite name="TS_01Registration.spec.ts" timestamp="2026-12-15T20:02:49.267Z" hostname="chromium" tests="5" failures="0" skipped="0" time="123.462" errors="0">
+<testcase name="Verify with mandatory fields [row1] @datadriven @master @web" classname="TS_01Registration.spec.ts" time="31.363">
+</testcase>
+<testcase name="Verify with all fields [row2] @datadriven @master @web" classname="TS_01Registration.spec.ts" time="26.999">
+</testcase>
+<testcase name="Verify with missing first name [row3] @datadriven @master @web" classname="TS_01Registration.spec.ts" time="30.298">
+</testcase>
+<testcase name="Verify with password mismatch [row4] @datadriven @master @web" classname="TS_01Registration.spec.ts" time="25.379">
+</testcase>
+<testcase name="Verify with wrong email [row5] @datadriven @master @web" classname="TS_01Registration.spec.ts" time="9.423">
+</testcase>
+</testsuite>
+<testsuite name="TS_02Login.spec.ts" timestamp="2026-12-15T20:02:49.267Z" hostname="chromium" tests="6" failures="0" skipped="0" time="26.053" errors="0">
+<testcase name="Data Driven Login For Valid Credential! [row 1] @datadriven @master @web" classname="TS_02Login.spec.ts" time="4.772">
+</testcase>
+<testcase name="Data Driven Login For invalid User with valid pass! [row 2] @datadriven @master @web" classname="TS_02Login.spec.ts" time="5.034">
+</testcase>
+<testcase name="Data Driven Login For Valid email with invalid pass! [row 3] @datadriven @master @web" classname="TS_02Login.spec.ts" time="4.227">
+</testcase>
+<testcase name="Data Driven Login For empty email! [row 4] @datadriven @master @web" classname="TS_02Login.spec.ts" time="3.485">
+</testcase>
+<testcase name="Data Driven Login For empty pass! [row 5] @datadriven @master @web" classname="TS_02Login.spec.ts" time="4.597">
+</testcase>
+<testcase name="Data Driven Login For empty email and pass! [row 6] @datadriven @master @web" classname="TS_02Login.spec.ts" time="3.938">
+</testcase>
+</testsuite>
+<testsuite name="TS_03ProductCategory.spec.ts" timestamp="2026-12-15T20:02:49.267Z" hostname="chromium" tests="4" failures="0" skipped="0" time="19.369" errors="0">
+<testcase name="Verify category count" classname="TS_03ProductCategory.spec.ts" time="3.898">
+</testcase>
+<testcase name="Verify logout is working properly:" classname="TS_03ProductCategory.spec.ts" time="5.393">
+</testcase>
+<testcase name="Verify first category should be Men Fashion" classname="TS_03ProductCategory.spec.ts" time="5.018">
+</testcase>
+<testcase name="Verify electronic item discount is showing" classname="TS_03ProductCategory.spec.ts" time="5.06">
+</testcase>
+</testsuite>
+<testsuite name="TS_04ProductListing.spec.ts" timestamp="2026-12-15T20:02:49.267Z" hostname="chromium" tests="10" failures="1" skipped="0" time="46.976" errors="0">
+<testcase name="Verify search with valid product name" classname="TS_04ProductListing.spec.ts" time="5.297">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\TS_04ProductListing-Verify-search-with-valid-product-name-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\test-results\TS_04ProductListing-Verify-search-with-valid-product-name-chromium\video.webm]]
+
+[[ATTACHMENT|..\test-results\TS_04ProductListing-Verify-search-with-valid-product-name-chromium\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(received).toBeTruthy()" type="expect.toBeTruthy">
+<![CDATA[  [chromium] › TS_04ProductListing.spec.ts:12:1 › Verify search with valid product name ────────────
+
+    Error: expect(received).toBeTruthy()
+
+    Received: false
+
+      21 |     const expected = await productListingPage.verifySearchProductName(expectedValue);
+      22 |
+    > 23 |     expect(expected).toBeTruthy();
+         |                      ^
+      24 | });
+      25 |
+      26 | test("Verify search with Invalid product name", async({productListingPage})=>{
+        at D:\Playwright\AutomationLabWebsite\tests\TS_04ProductListing.spec.ts:23:22
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\TS_04ProductListing-Verify-search-with-valid-product-name-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\TS_04ProductListing-Verify-search-with-valid-product-name-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\TS_04ProductListing-Verify-search-with-valid-product-name-chromium\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="Verify search with Invalid product name" classname="TS_04ProductListing.spec.ts" time="4.477">
+</testcase>
+<testcase name="Verify the product count is display correctly" classname="TS_04ProductListing.spec.ts" time="4.462">
+</testcase>
+<testcase name="Verify filter by Formal Type" classname="TS_04ProductListing.spec.ts" time="3.955">
+</testcase>
+<testcase name="Verify filter by Foooter Type" classname="TS_04ProductListing.spec.ts" time="4.126">
+</testcase>
+<testcase name="Verify filter by specific price range" classname="TS_04ProductListing.spec.ts" time="4.45">
+</testcase>
+<testcase name="Verify Filter By size of the Product" classname="TS_04ProductListing.spec.ts" time="4.011">
+</testcase>
+<testcase name="Verify filter by color" classname="TS_04ProductListing.spec.ts" time="5.074">
+</testcase>
+<testcase name="Verify filter sort by A - Z product names" classname="TS_04ProductListing.spec.ts" time="5.09">
+</testcase>
+<testcase name="Verify filter sort low to High price" classname="TS_04ProductListing.spec.ts" time="6.034">
+</testcase>
+</testsuite>
+<testsuite name="TS_05CartFunctionality.spec.ts" timestamp="2026-12-15T20:02:49.267Z" hostname="chromium" tests="6" failures="0" skipped="0" time="47.796" errors="0">
+<testcase name="Verify add to cart functionality" classname="TS_05CartFunctionality.spec.ts" time="7.705">
+</testcase>
+<testcase name="Verify product name added in the cart is same" classname="TS_05CartFunctionality.spec.ts" time="8.784">
+</testcase>
+<testcase name="Verify product price and total price to be same" classname="TS_05CartFunctionality.spec.ts" time="7.382">
+</testcase>
+<testcase name="Verify prices of the product when the qunatity is changed" classname="TS_05CartFunctionality.spec.ts" time="9.579">
+</testcase>
+<testcase name="Verify the delete product from the cart" classname="TS_05CartFunctionality.spec.ts" time="5.52">
+</testcase>
+<testcase name="Verify total amount of the products in cart" classname="TS_05CartFunctionality.spec.ts" time="8.826">
+</testcase>
+</testsuite>
+<testsuite name="TS_06CheckoutFunctionality.spec.ts" timestamp="2026-12-15T20:02:49.267Z" hostname="chromium" tests="3" failures="0" skipped="0" time="17.752" errors="0">
+<testcase name="Verify Checkout btn" classname="TS_06CheckoutFunctionality.spec.ts" time="7.299">
+</testcase>
+<testcase name="Verify total price to be eqaual on checkOutPage" classname="TS_06CheckoutFunctionality.spec.ts" time="6.562">
+</testcase>
+<testcase name="Verify checkout flow" classname="TS_06CheckoutFunctionality.spec.ts" time="3.891">
+</testcase>
+</testsuite>
+</testsuites>
